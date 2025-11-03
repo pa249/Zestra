@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zestra Host - View your order history and manage your hosting services.">
+    <meta name="keywords" content="orders, hosting, minecraft hosting, web hosting, Zestra Host">
+    <meta name="author" content="Zestra Host">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Orders - Zestra Host</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loading">
+        <div class="loader">
+            <div class="logo">Z</div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Zestra<span>Host</span></h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="mc-hosting.html" class="nav-link">MC Hosting</a>
+                </li>
+                <li class="nav-item">
+                    <a href="web-hosting.html" class="nav-link">Web Hosting</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="orders.html" class="nav-link active">Orders</a>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link login-btn">Login/Signup</a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Orders Section -->
+    <section class="orders-container">
+        <div class="container">
+            <h2 class="section-title">Your Orders</h2>
+            <div class="orders-grid">
+                <!-- Order 1 -->
+                <div class="order-card">
+                    <div class="order-header">
+                        <h3>Starter Plan - Minecraft Hosting</h3>
+                        <div class="order-status">Active</div>
+                    </div>
+                    <div class="order-date">Ordered on: June 15, 2023</div>
+                    <div class="order-details-grid">
+                        <div class="order-detail-item">
+                            <strong>Price</strong>
+                            <span>$5/month</span>
+                        </div>
+                        <div class="order-detail-item">
+                            <strong>Billing Cycle</strong>
+                            <span>1 Month</span>
+                        </div>
+                        <div class="order-detail-item">
+                            <strong>Server Software</strong>
+                            <span>Paper</span>
+                        </div>
+                        <div class="order-detail-item">
+                            <strong>Server Name</strong>
+                            <span>MyCraftServer</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Order 2 -->
+                <div class="order-card">
+                    <div class="order-header">
+                        <h3>Pro Plan - Web Hosting</h3>
+                        <div class="order-status">Active</div>
+                    </div>
+                    <div class="order-date">Ordered on: May 3, 2023</div>
+                    <div class="order-details-grid">
+                        <div class="order-detail-item">
+                            <strong>Price</strong>
+                            <span>$15/month</span>
+                        </div>
+                        <div class="order-detail-item">
+                            <strong>Billing Cycle</strong>
+                            <span>12 Months</span>
+                        </div>
+                        <div class="order-detail-item">
+                            <strong>Websites</strong>
+                            <span>Unlimited</span>
+                        </div>
+                        <div class="order-detail-item">
+                            <strong>Server Name</strong>
+                            <span>MyWebsite</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Order 3 -->
+                <div class="order-card">
+                    <div class="order-header">
+                        <h3>Basic Plan - Minecraft Hosting</h3>
+                        <div class="order-status">Expired</div>
+                    </div>
+                    <div class="order-date">Ordered on: March 10, 2023</div>
+                    <div class="order-details-grid">
+                        <div class="order-detail-item">
+                            <strong>Price</strong>
+                            <span>$8/month</span>
+                        </div>
+                        <div class="order-detail-item">
+                            <strong>Billing Cycle</strong>
+                            <span>3 Months</span>
+                        </div>
+                        <div class="order-detail-item">
+                            <strong>Server Software</strong>
+                            <span>Vanilla</span>
+                        </div>
+                        <div class="order-detail-item">
+                            <strong>Server Name</strong>
+                            <span>OldServer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Zestra<span>Host</span></h3>
+                    <p>Professional hosting services with a cozy touch. Reliable, fast, and secure hosting solutions.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="mc-hosting.html">Minecraft Hosting</a></li>
+                        <li><a href="web-hosting.html">Web Hosting</a></li>
+                        <li><a href="#">VPS Hosting</a></li>
+                        <li><a href="#">Cloud Hosting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-envelope"></i> support@zestrhost.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (123) 456-7890</li>
+                        <li><i class="fas fa-map-marker-alt"></i> San Francisco, CA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Zestra Host. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
